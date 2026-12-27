@@ -1,0 +1,11 @@
+services:
+  my-html:
+    build: .
+    image: my-html:v2
+    container_name: my-html
+    ports:
+      - "8050:80"
+    environment:
+      - APP_TITLE=${APP_TITLE:-生产环境}
+      - APP_ENV=${APP_ENV:-prod}
+    restart: unless-stopped

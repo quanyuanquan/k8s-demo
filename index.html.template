@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><title>${APP_TITLE}</title></head>
+<body>${APP_TITLE} - ${APP_ENV} - 666</body>
+</html>
